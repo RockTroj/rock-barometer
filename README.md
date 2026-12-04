@@ -69,10 +69,9 @@ Install the APK for your device. To use the apps together, install the phone APK
 <summary><strong>Android phone</strong> · 3 screenshots</summary>
 
 <p>
+<img width="1080" height="2961" alt="Screenshot_20261204_163707_Barometer" src="https://github.com/user-attachments/assets/a984d7ee-56c4-4f2c-9345-29ffbfd62403" />
 <img width="1080" height="4218" alt="Screenshot_20261204_163731_Barometer" src="https://github.com/user-attachments/assets/7572b094-1d83-4217-aca2-dae6db84cb01" />
 <img width="2340" height="1080" alt="Screenshot_20261204_163722_Barometer" src="https://github.com/user-attachments/assets/ef50a3d5-ef05-4a40-8b5d-95140e3738d0" />
-<img width="1080" height="2961" alt="Screenshot_20261204_163707_Barometer" src="https://github.com/user-attachments/assets/a984d7ee-56c4-4f2c-9345-29ffbfd62403" />
-
 </p>
 <p>
 <img width="1080" height="279" alt="Screenshot_20261123_092109_One UI Home" src="https://github.com/user-attachments/assets/76298b30-912f-44c4-8151-31dfeafa5417" />
