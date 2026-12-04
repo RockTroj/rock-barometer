@@ -40,12 +40,9 @@ A shorter recording interval uses more battery power but gives you more readings
 
 ## Downloads
 
-[Latest release](https://github.com/RockTroj/rock-barometer/releases/latest)
+**[Download the latest version for Wear OS and Android](https://github.com/RockTroj/rock-barometer/releases/latest)**
 
-| Device | Version 2.2.6 |
-| --- | --- |
-| Android phone | [Download the phone APK](https://github.com/RockTroj/rock-barometer/releases/download/v2.2.6/Barometr-Phone-2.2.6.apk) |
-| Wear OS watch | [Download the watch APK](https://github.com/RockTroj/rock-barometer/releases/download/v2.2.6/Barometr-WearOS-2.2.6.apk) |
+Under **Assets**, choose the **WearOS** APK for your watch or the **Phone** APK for your Android phone.
 
 Install the APK for your device. To use the apps together, install the phone APK on your phone and the Wear OS APK on your watch, then pair the devices.
 
