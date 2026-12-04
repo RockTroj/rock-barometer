@@ -1,6 +1,7 @@
 # Rock Barometer for Wear OS and Android — Offline Pressure Tracking with a 7-Day Graph
 
-<img width="1024" height="500" alt="Screenshot_20261123_091753_watch 3" src="https://github.com/user-attachments/assets/e1db5897-6496-4dac-8ff2-6740885407bd" />
+<img width="1067" height="521" alt="Screenshot" src="https://github.com/user-attachments/assets/c749c05f-de50-4f6b-b5ce-dda5d91b78c1" />
+
 
 Rock Barometer has two apps, one for Wear OS watches and one for Android phones. Both show atmospheric pressure on an analog dial and keep up to seven days of readings. You can view the pressure Graph right on your watch.
 
@@ -52,13 +53,14 @@ Install the APK for your device. To use the apps together, install the phone APK
 <summary><strong>Wear OS</strong> · 5 screenshots</summary>
 
 <p>
-<a href="https://github.com/user-attachments/assets/d8e3f3eb-8e7a-41f4-a836-9089434725e0"><img src="https://github.com/user-attachments/assets/d8e3f3eb-8e7a-41f4-a836-9089434725e0" alt="Wear OS pressure dial" width="158"></a>
-<a href="https://github.com/user-attachments/assets/f5b5ed77-75e0-410c-94bf-af3186a55dc3"><img src="https://github.com/user-attachments/assets/f5b5ed77-75e0-410c-94bf-af3186a55dc3" alt="Wear OS pressure history" width="158"></a>
-<a href="https://github.com/user-attachments/assets/7e5471b5-1d1d-452e-92fc-10775da65c62"><img src="https://github.com/user-attachments/assets/7e5471b5-1d1d-452e-92fc-10775da65c62" alt="Wear OS pressure tile" width="158"></a>
+<img width="480" height="480" alt="Screenshot_20261204_163413_watch" src="https://github.com/user-attachments/assets/b09b21b5-ba75-4e37-a866-f6a24a1b780c" />
+<img width="480" height="480" alt="Screenshot_20261204_163605_One UI Watch Home" src="https://github.com/user-attachments/assets/47b0a528-ce9c-4f2e-8896-447700961649" />
+<img width="480" height="480" alt="Screenshot_20261204_163422_watch" src="https://github.com/user-attachments/assets/8dc3f5ab-8ca6-4d41-b499-778fa83bcb47" />
+
 </p>
 <p>
-<a href="https://github.com/user-attachments/assets/6cc0f2e5-1eec-4821-910b-553ee466fd76"><img src="https://github.com/user-attachments/assets/6cc0f2e5-1eec-4821-910b-553ee466fd76" alt="Wear OS pressure units" width="146"></a>
-<a href="https://github.com/user-attachments/assets/28276add-6b24-47b3-9969-ad08c549edad"><img src="https://github.com/user-attachments/assets/28276add-6b24-47b3-9969-ad08c549edad" alt="Wear OS recording intervals" width="146"></a>
+<img width="480" height="480" alt="Screenshot_20261204_163438_watch" src="https://github.com/user-attachments/assets/624bbc40-05b7-4226-9a25-f4cd0d2306df" />
+<img width="480" height="480" alt="Screenshot_20261204_163430_watch" src="https://github.com/user-attachments/assets/2f53a6f2-cfce-45f3-81e0-c654e297f147" />
 </p>
 
 </details>
@@ -67,11 +69,14 @@ Install the APK for your device. To use the apps together, install the phone APK
 <summary><strong>Android phone</strong> · 3 screenshots</summary>
 
 <p>
-<a href="https://github.com/user-attachments/assets/e341cdcb-1dbf-4699-b07c-3f38de1e17b8"><img src="https://github.com/user-attachments/assets/e341cdcb-1dbf-4699-b07c-3f38de1e17b8" alt="Android phone pressure dial using the watch sensor" height="250"></a>
-<a href="https://github.com/user-attachments/assets/edcf7265-c119-4dec-9273-e3008ebd791f"><img src="https://github.com/user-attachments/assets/edcf7265-c119-4dec-9273-e3008ebd791f" alt="Android pressure Graph and export buttons" height="250"></a>
+<img width="1080" height="4218" alt="Screenshot_20261204_163731_Barometer" src="https://github.com/user-attachments/assets/7572b094-1d83-4217-aca2-dae6db84cb01" />
+<img width="2340" height="1080" alt="Screenshot_20261204_163722_Barometer" src="https://github.com/user-attachments/assets/ef50a3d5-ef05-4a40-8b5d-95140e3738d0" />
+<img width="1080" height="2961" alt="Screenshot_20261204_163707_Barometer" src="https://github.com/user-attachments/assets/a984d7ee-56c4-4f2c-9345-29ffbfd62403" />
+
 </p>
 <p>
-<a href="https://github.com/user-attachments/assets/9dec53b3-489b-4630-9678-3b6beca10dbf"><img src="https://github.com/user-attachments/assets/9dec53b3-489b-4630-9678-3b6beca10dbf" alt="Full-screen pressure Graph in landscape on Android" width="510"></a>
+<img width="1080" height="279" alt="Screenshot_20261123_092109_One UI Home" src="https://github.com/user-attachments/assets/76298b30-912f-44c4-8151-31dfeafa5417" />
+
 </p>
 
 </details>
